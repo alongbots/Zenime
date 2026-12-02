@@ -8,7 +8,7 @@
     "build:functions": "tsc -p tsconfig.functions.json",
     "build": "npm run build:functions && vite build",
     "preview": "vite preview",
-    "start": "bun run ./server/server.ts",
+    "start": "vite build && bun run ./server/server.ts",
     "lint": "eslint . --ext js,jsx,ts,tsx --report-unused-disable-directives --max-warnings 0",
     "format": "prettier --write ."
   },
