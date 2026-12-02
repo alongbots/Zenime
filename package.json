@@ -1,3 +1,4 @@
+
 {
   "name": "miruro_no_kuon",
   "private": true,
@@ -8,7 +9,7 @@
     "build:functions": "tsc -p tsconfig.functions.json",
     "build": "npm run build:functions && vite build",
     "preview": "vite preview",
-    "start": "vite build && bun run ./server/server.ts",
+    "start": "bun run ./server/server.ts",
     "lint": "eslint . --ext js,jsx,ts,tsx --report-unused-disable-directives --max-warnings 0",
     "format": "prettier --write ."
   },
@@ -16,7 +17,6 @@
     "@apollo/client": "^3.10.1",
     "@fortawesome/fontawesome-svg-core": "^6.5.1",
     "@fortawesome/free-solid-svg-icons": "^6.5.1",
-    "@fortawesome/react-fontawesome": "^0.2.0",
     "@netlify/functions": "^1.0.0",
     "@types/cors": "^2.8.17",
     "@types/express": "^4.17.21",
